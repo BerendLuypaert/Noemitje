@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>voor mijn lief Noémitje</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="floating-hearts" aria-hidden="true">
+      <span>♥</span>
+      <span>♥</span>
+      <span>♥</span>
+      <span>♥</span>
+      <span>♥</span>
+      <span>♥</span>
+      <span>♥</span>
+      <span>♥</span>
+    </div>
+    <main class="page">
+      <section class="intro" aria-labelledby="main-title">
+        <p class="kicker">Een klein stukje liefde, speciaal voor jou</p>
+        <h1 id="main-title">voor mijn lief Noémitje</h1>
+        <div class="music-controls">
+          <button id="musicButton" class="music-button" type="button">
+            <span id="musicButtonText">Muziek</span>
+            <span aria-hidden="true">♪</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="viewer" aria-live="polite">
+        <div class="media-frame" id="mediaFrame">
+          <img id="photo" class="media is-visible" alt="Mooie herinnering met Noémitje" />
+          <video id="video" class="media" controls playsinline></video>
+          <div class="heart-transition" id="heartTransition" aria-hidden="true">♥</div>
+        </div>
+
+        <div class="controls">
+          <p id="counter" class="counter"></p>
+          <button id="nextButton" class="next-button" type="button">
+            <span>Volgende herinnering</span>
+            <span aria-hidden="true">♥</span>
+          </button>
+        </div>
+        <p class="surprise-note">Op het einde wacht er nog een kleine verrassing op jou.</p>
+      </section>
+
+      <section id="finalMessage" class="final-message" hidden>
+        <p class="kicker">Na al deze momenten blijft er maar één ding over</p>
+        <h2>Lieve Noémi,</h2>
+        <p>
+          Bij elke foto zie ik en merk ik dat ik steeds meer op je verliefd word,
+          hoe mooi, uniek, creatief en talentvol jij bent is abnormaal. Ik bewonder
+          je echt, dat mag je weten. Ik heb nog nooit van iemand meer gehouden als
+          van jou, bij elke foto zie ik jou, zie ik ons, zie ik een toekomst. Ik
+          voel me echt een klein gelukszakske da mag je weten haha. je bent
+          prachtig Noémi, vanbinnen en vanbuiten, weet dat en onthoud dat en laat
+          niemand, ook niet jezelf ooit anders zeggen. Ik hou van jou, vandaag,
+          morgen en nog veel langer dan woorden ooit kunnen zeggen.
+        </p>
+        <button id="restartButton" class="next-button restart-button" type="button">
+          <span>Alles opnieuw afspelen</span>
+          <span aria-hidden="true">♥</span>
+        </button>
+      </section>
+    </main>
+
+    <audio id="musicPlayer" src="assets/are-we-still-friends.mp3" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
